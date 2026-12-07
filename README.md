@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="KAAS v2.0 — React Native Finance" />
+</div>
+
+<div align="center">
 
 <img src="assets/kaas_splash.jpg" width="160" style="border-radius: 24px;" alt="KAAS React Native Logo" />
 
