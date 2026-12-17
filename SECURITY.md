@@ -8,3 +8,6 @@
 
 ## Reporting Issues
 Please report any security concerns privately via email to **rahaman171920@gmail.com**.
+
+## Android Manifest Hardening (17 Dec 2026)
+- Configured `android:allowBackup="false"` and `android:usesCleartextTraffic="false"` in `AndroidManifest.xml` to protect offline AsyncStorage ledger entries from ADB backups and unencrypted HTTP traffic.
