@@ -118,6 +118,7 @@ flowchart LR
 
 - **Zero Backend / Zero Cloud Sync**: Financial ledgers, recurring bills, and receipt photos never leave the user's Android device.
 - **Zero Analytics or Ads**: No third-party tracking SDKs, telemetry beacons, or ad networks.
+- **Hardened Android Manifest**: Enforces `android:allowBackup="false"` and `android:usesCleartextTraffic="false"` to protect offline `AsyncStorage` ledgers from ADB backup extraction and unencrypted cleartext traffic.
 - **Minimal Permissions**: Only requests `CAMERA` (for receipt scanning), `POST_NOTIFICATIONS`, and `SCHEDULE_EXACT_ALARM` (for offline bill due reminders).
 
 ---
