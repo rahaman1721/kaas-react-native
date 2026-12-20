@@ -123,7 +123,36 @@ flowchart LR
 
 ---
 
-## 👨‍💻 Author
+---
 
-**Obaidhur Rahaman** — Full Stack Developer · React Native & Hybrid Mobile Engineer · UI/UX Designer  
-🌐 [Portfolio](https://rahaman1721.framer.website) · 🐙 [GitHub](https://github.com/rahaman1721) · 💼 [LinkedIn](https://www.linkedin.com/in/obaidhur-rahaman-1721z) · 📧 [rahaman171920@gmail.com](mailto:rahaman171920@gmail.com)
+## 👨‍💻 Author, Engineering Scope & Hiring Availability
+
+**Obaidhur Rahaman** — **React Native Mobile Engineer (React Native 0.88 · Expo SDK 58 · Hermes · Google ML Kit OCR)**  
+**Education:** B.E. ECE (Anna University Regional Campus Madurai) · Diploma CSE · Webflow & UI/UX Certified  
+**Languages:** Tamil · English · Hindi  
+
+- **Project Verified Impact (`kaas-react-native`):** Zero-cloud native finance Passbook app with Google ML Kit offline receipt OCR, sum-of-others total inference, bilingual Easy Mode, scheduled bill alarms, hardened AndroidManifest (allowBackup=false, usesCleartextTraffic=false), and 10/10 Vitest + strict TypeScript.
+- **Immediate Availability (`0` Days Notice):** Actively seeking full-time, hybrid, on-site, or remote roles:
+  - **Priority 1 (India):** **Chennai · Madurai · Coimbatore · Tamil Nadu · Bengaluru**
+  - **Priority 2 (APAC):** **Singapore** *(Open to relocation / remote)*
+  - **Priority 3 (GCC):** **Dubai (UAE) · Abu Dhabi · Saudi Arabia (Riyadh / Jeddah / KSA)**
+
+<div align="center">
+
+[![Immediate Joiner](https://img.shields.io/badge/Notice_Period-Immediate_Joiner_(0_Days)-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
+[![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
+
+<br/>
+
+[![GitHub Profile](https://img.shields.io/badge/Explore_All_Repositories-github.com%2Frahaman1721-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahaman1721)
+
+</div>
+
+### 🔍 ATS Search Tags & Hiring Hashtags
+#ReactNativeDeveloper #Expo #TypeScript #GoogleMLKit #OCR #MobileAppDeveloper #Hermes #OfflineFirst #AndroidDeveloper #ChennaiJobs #MaduraiJobs #SingaporeTech #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+
+<div align="center">
+  <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
+</div>
