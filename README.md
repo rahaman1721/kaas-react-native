@@ -150,8 +150,7 @@ flowchart LR
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#ReactNativeDeveloper #Expo #TypeScript #GoogleMLKit #OCR #MobileAppDeveloper #Hermes #OfflineFirst #AndroidDeveloper #ChennaiJobs #MaduraiJobs #SingaporeTech #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: ReactNativeDeveloper, Expo, TypeScript, GoogleMLKit, OCR, MobileAppDeveloper, Hermes, OfflineFirst, AndroidDeveloper, ChennaiJobs, MaduraiJobs, SingaporeTech, DubaiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
