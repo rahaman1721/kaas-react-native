@@ -18,7 +18,7 @@
 
 <br/>
 
-📦 **[Download Signed Release APK — `KaasApp-ReactNative.apk` (v2.0.0)](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.0.0)**
+📦 **[Direct 1-Click Download — `KaasApp-ReactNative.apk` (63.58 MB, v2.0.0)](https://github.com/rahaman1721/kaas-react-native/releases/download/v2.0.0/KaasApp-ReactNative.apk)** · 📂 **[Browse `apk/` Folder](apk/KaasApp-ReactNative.apk)** · 🏷️ **[Release Notes](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.0.0)**
 
 </div>
 
